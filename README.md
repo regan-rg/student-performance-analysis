@@ -22,6 +22,9 @@ Microsoft Excel — formulas and native charting.
 2. Applied an IF-based rule to flag PASS/FAIL status
 3. Computed class-level summary statistics (average, highest, lowest)
 4. Built a comparative bar chart ranking students by average score
+## Screenshots
+
+![Average score per student](images/average-score-chart.png)
 
 ## Key Insights
 - Class average: 68.9
